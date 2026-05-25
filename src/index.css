@@ -1,0 +1,147 @@
+:root {
+  --bg: #f2f5fb;
+  --bg-raised: rgba(255, 255, 255, 0.68);
+  --surface: rgba(255, 255, 255, 0.76);
+  --surface-solid: #ffffff;
+  --surface-tinted: rgba(244, 248, 255, 0.88);
+  --text: #34415a;
+  --text-strong: #121a2b;
+  --muted: #64718a;
+  --secondary: #78859e;
+  --border: rgba(56, 77, 113, 0.12);
+  --border-strong: rgba(38, 83, 145, 0.22);
+  --code-bg: rgba(81, 111, 161, 0.09);
+  --chip-bg: rgba(58, 99, 166, 0.1);
+  --muted-bg: rgba(88, 106, 139, 0.08);
+  --accent: #087cf2;
+  --accent-hover: #066fe0;
+  --accent-2: #5558ee;
+  --cyan: #00a7c4;
+  --accent-soft: rgba(8, 124, 242, 0.1);
+  --success-bg: rgba(32, 184, 113, 0.11);
+  --success-text: #087f51;
+  --warning-bg: rgba(255, 167, 38, 0.14);
+  --warning-text: #936000;
+  --danger-bg: rgba(237, 68, 94, 0.1);
+  --danger-text: #cc2543;
+  --info-bg: rgba(8, 124, 242, 0.075);
+  --info-text: #1765b7;
+  --shadow-card: 0 1px 2px rgba(28, 45, 79, 0.04), 0 16px 38px rgba(29, 52, 91, 0.065);
+  --shadow-raised: 0 18px 42px rgba(21, 44, 85, 0.11);
+  --scrollbar-thumb: rgba(69, 91, 126, 0.24);
+  --scrollbar-thumb-hover: rgba(26, 93, 174, 0.43);
+  --scrollbar-track: rgba(81, 108, 154, 0.065);
+  --mono: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+  --sans:
+    -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif;
+
+  color: var(--text);
+  background: var(--bg);
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.45;
+  letter-spacing: 0;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #101521;
+    --bg-raised: rgba(27, 34, 51, 0.76);
+    --surface: rgba(27, 34, 51, 0.78);
+    --surface-solid: #1c2435;
+    --surface-tinted: rgba(25, 34, 53, 0.94);
+    --text: #ced6e6;
+    --text-strong: #f3f7ff;
+    --muted: #9aa8bf;
+    --secondary: #8291aa;
+    --border: rgba(255, 255, 255, 0.11);
+    --border-strong: rgba(255, 255, 255, 0.17);
+    --code-bg: rgba(111, 135, 181, 0.16);
+    --chip-bg: rgba(93, 128, 195, 0.2);
+    --muted-bg: rgba(105, 124, 160, 0.13);
+    --accent: #2996ff;
+    --accent-hover: #53aaff;
+    --accent-2: #8584ff;
+    --cyan: #35cede;
+    --accent-soft: rgba(41, 150, 255, 0.16);
+    --success-bg: rgba(48, 209, 88, 0.16);
+    --success-text: #30d158;
+    --warning-bg: rgba(255, 159, 10, 0.16);
+    --warning-text: #ffd60a;
+    --danger-bg: rgba(255, 69, 58, 0.18);
+    --danger-text: #ff453a;
+    --info-bg: rgba(41, 150, 255, 0.14);
+    --info-text: #76bbff;
+    --shadow-card: 0 14px 38px rgba(0, 0, 0, 0.22);
+    --shadow-raised: 0 20px 48px rgba(0, 0, 0, 0.32);
+    --scrollbar-thumb: rgba(173, 190, 221, 0.25);
+    --scrollbar-thumb-hover: rgba(85, 166, 255, 0.5);
+    --scrollbar-track: rgba(255, 255, 255, 0.045);
+  }
+}
+
+* {
+  box-sizing: border-box;
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+}
+
+*::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+
+*::-webkit-scrollbar-track {
+  border-radius: 999px;
+  background: var(--scrollbar-track);
+}
+
+*::-webkit-scrollbar-thumb {
+  min-height: 40px;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  background: var(--scrollbar-thumb);
+  background-clip: padding-box;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: var(--scrollbar-thumb-hover);
+  background-clip: padding-box;
+}
+
+*::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+body {
+  min-width: 360px;
+  margin: 0;
+  background:
+    radial-gradient(circle at 18% -4%, rgba(39, 147, 255, 0.17), transparent 410px),
+    radial-gradient(circle at 84% 6%, rgba(93, 87, 235, 0.11), transparent 420px),
+    radial-gradient(circle at 53% 44%, rgba(0, 177, 205, 0.045), transparent 560px),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.72), transparent 390px),
+    var(--bg);
+  background-attachment: fixed;
+}
+
+button {
+  font: inherit;
+}
+
+h1 {
+  margin: 0;
+  color: var(--text-strong);
+  font-size: 28px;
+  font-weight: 650;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+}
+
+code {
+  font-family: var(--mono);
+}
